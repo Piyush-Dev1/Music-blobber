@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vite App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <video autoplay muted loop playsinline id="bgVideo">
+    <source src="/27770-365891067.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+
+  <canvas id="canvas"></canvas>
+  <div class="menu">
+    <button id="fileBtn">Choose Audio file</button>
+    <input type="file" id="fileInput" accept="audio/*" />
+    <button id="playBtn">Play</button>
+    <button id="pauseBtn">Pause</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+  <div class="right-side">
+    <h1>Vibe Check</h1>
+    <h1>Prince</h1>
+  </div>
+
+
+
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
